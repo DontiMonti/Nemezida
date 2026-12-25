@@ -1,4 +1,6 @@
-# Переход на Nemezida 1.0.0
+# Переход на Nemezida
+
+Если у вас уже установлена Nemezida 1.0.0, проверьте обновления в меню **Настройки → Обновления**. При включённом автообновлении запустите игру с доступом к интернету. Новая версия загрузчика установится после выхода. Если обновляете вручную, замените JAR своей сборки при закрытой игре, сохранив папку настроек.
 
 Версия 1.0.0 открывает новую серию выпусков для Minecraft Java 1.21.11. С прежней 1.0.38 и более ранних сборок можно перейти сразу. Один раз замените старый мод в каждом профиле. Дальше обновлениями управляет Nemezida.
 
@@ -14,8 +16,8 @@
 
 | Клиент | Файл | Клавиша меню по умолчанию |
 | --- | --- | --- |
-| Обычный Fabric | [Nemezida-Loader.jar](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.0/Nemezida-Loader.jar) | Правый Shift |
-| Сборка для Pulse | [Скачать вариант Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.0/Nemezida-Loader-pulse-1.0.0.jar) | F8 |
+| Обычный Fabric | [Nemezida-Loader.jar](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.2/Nemezida-Loader.jar) | Правый Shift |
+| Сборка для Pulse | [Скачать вариант Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.2/Nemezida-Loader-pulse-1.0.2.jar) | F8 |
 
 Положите выбранный файл в `mods` под именем **`Nemezida-Loader.jar`**. Для Pulse переименуйте скачанный файл. Проверьте расширение, если Windows скрывает его. В папке должен остаться один JAR Nemezida. Отдельно скачивать Core, файлы подписей или исходники GitHub для установки не нужно.
 

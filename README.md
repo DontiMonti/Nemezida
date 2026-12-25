@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DontiMonti/Nemezida/releases/download/v1.0.0/Nemezida-Loader.jar"><img src="./assets/download-fabric.svg" alt="Скачать Nemezida для Fabric" width="304"></a>
-  <a href="https://github.com/DontiMonti/Nemezida/releases/download/v1.0.0/Nemezida-Loader-pulse-1.0.0.jar"><img src="./assets/download-pulse.svg" alt="Скачать Nemezida для PulseVisuals" width="304"></a>
+  <a href="https://github.com/DontiMonti/Nemezida/releases/download/v1.0.2/Nemezida-Loader.jar"><img src="./assets/download-fabric.svg" alt="Скачать Nemezida для Fabric" width="304"></a>
+  <a href="https://github.com/DontiMonti/Nemezida/releases/download/v1.0.2/Nemezida-Loader-pulse-1.0.2.jar"><img src="./assets/download-pulse.svg" alt="Скачать Nemezida для PulseVisuals" width="304"></a>
 </p>
 
 <p align="center">
@@ -29,13 +29,13 @@
 ## Установка на Fabric
 
 1. Выберите профиль **Fabric 1.21.11** в лаунчере. Если такого профиля ещё нет, создайте его с помощью [установщика Fabric](https://fabricmc.net/use/installer/) или средствами лаунчера.
-2. [Скачайте Nemezida для Fabric](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.0/Nemezida-Loader.jar). Положите `Nemezida-Loader.jar` в папку `mods` этого профиля. Если Fabric API ещё не установлен, [скачайте его](https://modrinth.com/mod/fabric-api/versions?g=1.21.11) и положите туда же.
+2. [Скачайте Nemezida для Fabric](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.2/Nemezida-Loader.jar). Положите `Nemezida-Loader.jar` в папку `mods` этого профиля. Если Fabric API ещё не установлен, [скачайте его](https://modrinth.com/mod/fabric-api/versions?g=1.21.11) и положите туда же.
 3. Запустите профиль Fabric. Нажмите **правый Shift** или введите `/aliases` в чате. Войдите в Staff Space.
 
 ## Установка на PulseVisuals
 
 1. Откройте папку профиля **PulseVisuals для 1.21.11**. Проверьте версии Fabric Loader и Fabric API. Если Fabric API в сборке нет, [скачайте его](https://modrinth.com/mod/fabric-api/versions?g=1.21.11) и положите в `mods`.
-2. [Скачайте Nemezida для Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.0/Nemezida-Loader-pulse-1.0.0.jar). Переименуйте `Nemezida-Loader-pulse-1.0.0.jar` в **`Nemezida-Loader.jar`**. Именно это имя нужно для автообновления загрузчика. Если Windows скрывает расширения, введите только `Nemezida-Loader`.
+2. [Скачайте Nemezida для Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.2/Nemezida-Loader-pulse-1.0.2.jar). Переименуйте `Nemezida-Loader-pulse-1.0.2.jar` в **`Nemezida-Loader.jar`**. Именно это имя нужно для автообновления загрузчика. Если Windows скрывает расширения, введите только `Nemezida-Loader`.
 3. Поместите переименованный файл в `mods` профиля PulseVisuals рядом с Fabric API. Проверьте, что в этой папке только один JAR Nemezida.
 4. Запустите PulseVisuals. Нажмите **F8** или введите `/aliases` в чате. Войдите в Staff Space.
 
@@ -50,6 +50,12 @@
 В выбранном окне появятся карточки нарушений с обоих клиентов. Сообщения из двух игровых чатов в общую ленту не копируются. При совпадении режима и номера сервера мод скрывает дубли. Если карточки не приходят, проверьте, выключен ли «Тихий режим» в обоих окнах.
 
 ## Частые вопросы
+
+**Как изменить размер интерфейса?** В настройках над тихим режимом передвиньте ползунок «Масштаб меню и худа». Значение слева меняется от 0,1 до 3,0. Отпустите ползунок для применения. Для возврата к 1,0 нажмите **Ctrl+0** в меню. Для отдельной настройки карточек выберите **«Переместить HUD»** и прокрутите колесо над нужной карточкой.
+
+**Кому приходят карточки по 2.8?** Сотрудникам с должности «Младший модератор» и выше. В каждом окне мод проверяет должность вошедшего сотрудника.
+
+**Что делать, если вы отправили отчёт через браузер?** Вернитесь в игру. Мод сверит напоминания с сайтом. Если напоминание осталось, проверьте статус отчёта, вложение и данные наказания в разделе **«Мои отчёты»**, прежде чем отправлять повторно.
 
 **Как управлять обновлениями?** В разделе **Настройки → Обновления** можно проверить версию, выбрать стабильный или тестовый канал и отдельно отключить автообновление Core и Loader. Core обновляется при запуске игры. Если проверка не успеет завершиться, новый модуль загрузится при следующем запуске. Loader обновляется после закрытия игры.
 
