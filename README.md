@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DontiMonti/Nemezida/releases/download/v1.0.12/Nemezida-Loader.jar"><img src="./assets/download-fabric.svg" alt="Скачать Nemezida для Fabric" width="304"></a>
-  <a href="https://github.com/DontiMonti/Nemezida/releases/download/v1.0.12/Nemezida-Loader-pulse-1.0.12.jar"><img src="./assets/download-pulse.svg" alt="Скачать Nemezida для PulseVisuals" width="304"></a>
+  <a href="https://github.com/DontiMonti/Nemezida/releases/download/v1.0.13/Nemezida-Loader.jar"><img src="./assets/download-fabric.svg" alt="Скачать Nemezida для Fabric" width="304"></a>
+  <a href="https://github.com/DontiMonti/Nemezida/releases/download/v1.0.13/Nemezida-Loader-pulse-1.0.13.jar"><img src="./assets/download-pulse.svg" alt="Скачать Nemezida для PulseVisuals" width="304"></a>
 </p>
 
 <p align="center">
@@ -30,14 +30,14 @@
 ## Установка на Fabric
 
 1. Выберите профиль **Fabric 1.21.11** в лаунчере. Если такого профиля ещё нет, создайте его с помощью [установщика Fabric](https://fabricmc.net/use/installer/) или средствами лаунчера.
-2. [Скачайте Nemezida для Fabric](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.12/Nemezida-Loader.jar). Положите `Nemezida-Loader.jar` в папку `mods` этого профиля. Если Fabric API ещё не установлен, [скачайте его](https://modrinth.com/mod/fabric-api/versions?g=1.21.11) и положите туда же.
+2. [Скачайте Nemezida для Fabric](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.13/Nemezida-Loader.jar). Положите `Nemezida-Loader.jar` в папку `mods` этого профиля. Если Fabric API ещё не установлен, [скачайте его](https://modrinth.com/mod/fabric-api/versions?g=1.21.11) и положите туда же.
 3. Запустите профиль Fabric. Нажмите **правый Shift** или введите `/aliases` в чате. Войдите в Staff Space.
 
 ## Установка на PulseVisuals
 
 1. Откройте папку профиля **PulseVisuals для 1.21.11**. Проверьте версии Fabric Loader и Fabric API. Если Fabric API в сборке нет, [скачайте его](https://modrinth.com/mod/fabric-api/versions?g=1.21.11) и положите в `mods`.
-2. [Скачайте Nemezida для Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.12/Nemezida-Loader-pulse-1.0.12.jar). Переименуйте `Nemezida-Loader-pulse-1.0.12.jar` в **`Nemezida-Loader.jar`**. Именно это имя нужно для автообновления загрузчика. Если Windows скрывает расширения, введите только `Nemezida-Loader`.
-3. Поместите переименованный файл в `mods` профиля PulseVisuals рядом с Fabric API. Проверьте, что в этой папке только один JAR Nemezida.
+2. [Скачайте Nemezida для Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.13/Nemezida-Loader-pulse-1.0.13.jar). Можно оставить имя `Nemezida-Loader-pulse-1.0.13.jar`.
+3. Поместите файл в `mods` профиля PulseVisuals рядом с Fabric API. Проверьте, что в этой папке только один JAR Nemezida.
 4. Запустите PulseVisuals. Нажмите **F8** или введите `/aliases` в чате. Войдите в Staff Space.
 
 > Обе сборки прошли проверку запуска под обычным Fabric. Запуск через PulseVisuals, вход в Staff Space и меню после входа пока не проверены.
@@ -77,7 +77,7 @@
 
 **Как отправить ложное срабатывание?** Нажмите **«Ложное срабатывание?»** на карточке и подтвердите кнопкой **«Отправить»**. В Discord разработчика уйдут снимок сообщения, ники и правило. Крестик закрывает карточку без отправки. Отдельно в **«Проблеме»** можно включить **«Снимки при смене правила»** для подтверждённого мута по другому правилу.
 
-**Как обновляется мод?** При запуске и каждый час Nemezida проверяет выбранный канал и скачивает обновления автоматически. Чтобы проверить версию вручную, откройте **Настройки → Обновления**. Когда новая версия готова, нажмите **«Установить при выходе»**, чтобы доиграть, или **«Закрыть игру»**, чтобы выйти сразу. В обоих случаях новая версия заработает при следующем запуске. Обновления обязательны. Сменить канал можно до начала загрузки.
+**Как обновляется мод?** При запуске и каждый час Nemezida проверяет выбранный канал и скачивает обновления автоматически. Чтобы проверить версию вручную, откройте **Настройки → Обновления**. Когда новая версия готова, нажмите **«Установить при выходе»**, чтобы доиграть, или **«Закрыть игру»**, чтобы выйти сразу. После выхода запустите игру снова. Если в меню уже обновился Core, а Loader всё ещё старый, дождитесь готовности установки и ещё раз полностью перезапустите игру. Номер копии в имени файла, например `(1)`, можно оставить. Обновления обязательны. Сменить канал можно до начала загрузки.
 
 **Где хранятся настройки?** У каждого профиля своя папка `config/Nemezida`. Сохраните её при переносе сборки. Если меняли клавишу меню, проверьте её в настройках управления Minecraft.
 

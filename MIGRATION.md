@@ -16,10 +16,10 @@
 
 | Клиент | Файл | Клавиша меню по умолчанию |
 | --- | --- | --- |
-| Обычный Fabric | [Nemezida-Loader.jar](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.12/Nemezida-Loader.jar) | Правый Shift |
-| Сборка для Pulse | [Скачать вариант Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.12/Nemezida-Loader-pulse-1.0.12.jar) | F8 |
+| Обычный Fabric | [Nemezida-Loader.jar](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.13/Nemezida-Loader.jar) | Правый Shift |
+| Сборка для Pulse | [Скачать вариант Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.13/Nemezida-Loader-pulse-1.0.13.jar) | F8 |
 
-Положите выбранный файл в `mods` под именем **`Nemezida-Loader.jar`**. Для Pulse переименуйте скачанный файл. Проверьте расширение, если Windows скрывает его. В папке должен остаться один JAR Nemezida. Отдельно скачивать Core, файлы подписей или исходники GitHub для установки не нужно.
+Положите выбранный файл в `mods`. Можно сохранить имя скачанного файла, в том числе с номером копии вида `(1)`. Проверьте расширение, если Windows скрывает его. В папке должен остаться один JAR Nemezida. Отдельно скачивать Core, файлы подписей или исходники GitHub для установки не нужно.
 
 Оба варианта прошли запуск под обычным Fabric. Сам лаунчер PulseVisuals, вход в Staff Space и меню после входа в этом выпуске не проверены.
 
