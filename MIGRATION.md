@@ -16,8 +16,8 @@
 
 | Клиент | Файл | Клавиша меню по умолчанию |
 | --- | --- | --- |
-| Обычный Fabric | [Nemezida-Loader.jar](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.9/Nemezida-Loader.jar) | Правый Shift |
-| Сборка для Pulse | [Скачать вариант Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.9/Nemezida-Loader-pulse-1.0.9.jar) | F8 |
+| Обычный Fabric | [Nemezida-Loader.jar](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.10/Nemezida-Loader.jar) | Правый Shift |
+| Сборка для Pulse | [Скачать вариант Pulse](https://github.com/DontiMonti/Nemezida/releases/download/v1.0.10/Nemezida-Loader-pulse-1.0.10.jar) | F8 |
 
 Положите выбранный файл в `mods` под именем **`Nemezida-Loader.jar`**. Для Pulse переименуйте скачанный файл. Проверьте расширение, если Windows скрывает его. В папке должен остаться один JAR Nemezida. Отдельно скачивать Core, файлы подписей или исходники GitHub для установки не нужно.
 
